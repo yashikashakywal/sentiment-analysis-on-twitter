@@ -1,0 +1,8 @@
+nltk
+tweepy
+joblib
+pandas
+streamlit
+plotly
+scikit-learn
+requests
